@@ -1,0 +1,16 @@
+# PROS build artifacts
+bin/
+*.bin
+*.elf
+*.hex
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# EZ-Template example project zip files
+*.zip
